@@ -17,7 +17,7 @@ export default function SobreScreen() {
       <ThemedView style={styles.section}>
         <ThemedText type="title">Sobre</ThemedText>
         <ThemedText>
-          {`Frases BrBa é um app simples para gerar frases icônicas da série Breaking Bad.`}
+          {`Frases BrBa é um app simples para gerar frases icônicas da série.`}
         </ThemedText>
       </ThemedView>
 

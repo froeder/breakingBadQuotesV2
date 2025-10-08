@@ -157,7 +157,7 @@ export default function HomeScreen() {
       <ThemedView style={styles.stepContainer}>
  
         <ThemedText>
-          {`Gere frases icônicas da Série Breaking Bad.`}
+          {`Gere frases icônicas da Série.`}
         </ThemedText>
       </ThemedView>
       <ThemedView style={styles.stepContainer}>
